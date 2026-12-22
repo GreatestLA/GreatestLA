@@ -2,8 +2,7 @@
 
 I’m a Software Engineer and CS student who thrives on variety. I love getting under the hood of different technologies and testing my limits across the stack. Currently, I’m taking various fields for a spin to find the specific lane where I can drive the most impact and build high-velocity solutions.
 
-### 🔄 Current Lap
-I am currently interested in **AI Engineering**. I'm deep-diving into neural networks, LLM orchestration, and exploring how to build intelligent systems that run at peak performance.
+
 
 ---
 
